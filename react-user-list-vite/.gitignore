@@ -1,0 +1,51 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Thư mục examples/demo không cần thiết - CHỈ GIỮ UserAndArticle
+src/BooksManager/
+src/CallUserAndArticle/
+src/Contacts_Management/
+src/LoadingAPIAsync/
+src/LoadingCallAPI/
+src/TodoListAPI-GET-POST/
+src/UserCallAPIAxios/
+
+# Backup files
+*.backup
+*.bak
+
+# Database backups (giữ dbmoi.json - database chính)
+db.json
+
+# Uploaded images (có thể bỏ nếu không cần)
+public/uploads/*.jpg
+public/uploads/*.JPG
+public/uploads/*.png
+public/uploads/*.jpeg
+!public/uploads/.gitkeep
+
+# CSS files không dùng
+src/App.css
+src/UserList.css

@@ -1,0 +1,78 @@
+{
+  "users": [
+    {
+      "name": "Tuan Anh",
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "name": "Minh An"
+    },
+    {
+      "id": "3",
+      "name": "Phuong Linh"
+    },
+    {
+      "id": "f1c0",
+      "name": "New User"
+    },
+    {
+      "id": "3449",
+      "name": "New User"
+    },
+    {
+      "id": "95fa",
+      "name": "New User"
+    },
+    {
+      "id": "2c04",
+      "name": "New User"
+    },
+    {
+      "id": "792f",
+      "name": ""
+    },
+    {
+      "id": "dc02",
+      "name": ""
+    },
+    {
+      "id": "2328",
+      "name": "trung"
+    },
+    {
+      "id": "817b",
+      "name": "trungchuche"
+    }
+  ],
+  "articles": [
+    {
+      "id": "1",
+      "title": "Học React cơ bản"
+    },
+    {
+      "id": "2",
+      "title": "Axios và API calls"
+    },
+    {
+      "id": "3",
+      "title": "State Management với useState"
+    },
+    {
+      "id": "4",
+      "title": "useEffect hooks trong React"
+    },
+    {
+      "id": "5",
+      "title": "CSS trong React"
+    },
+    {
+      "id": "6",
+      "title": "React Router Dom"
+    },
+    {
+      "id": "7",
+      "title": "Components và Props"
+    }
+  ]
+}
